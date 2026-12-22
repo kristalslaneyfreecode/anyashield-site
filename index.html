@@ -1468,7 +1468,7 @@ section,.stats-strip{scroll-margin-top:72px;}
 /* phone: bottom bar for one-thumb navigation */
 #mbar{display:none;}
 @media(max-width:768px){
-  #mbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;top:auto;z-index:900;background:#fff;border-top:1px solid #D6E0EE;padding:6px 6px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -6px 18px -12px rgba(13,27,42,.25);}
+  #mbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;top:auto;z-index:900;background:#fff;border-top:1px solid #D6E0EE;padding:6px 6px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -6px 18px -12px rgba(13,27,42,.25);}
   #mbar a,#mbar button{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 2px;border:0;background:none;color:#546E8A;font-size:.7rem;font-weight:600;text-decoration:none;border-radius:10px;min-height:48px;justify-content:center;}
   #mbar svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round;}
   #mbar .go{background:#0B5FFF;color:#fff;}
@@ -1532,6 +1532,7 @@ h1 em{background:linear-gradient(90deg,#0B5FFF 0%,#0B5FFF 35%,#5FA2FF 50%,#0B5FF
     <span class="logo-text">Anya<span>Shield</span></span>
   </div>
   <ul class="nav-links">
+    <li><a href="https://anyashield-stock-news.onrender.com/">News</a></li>
     <li><a href="#products">Products</a></li>
     <li><a href="#anya">Anya AI</a></li>
     <li><a href="#technical">Technical</a></li>
@@ -1549,6 +1550,7 @@ h1 em{background:linear-gradient(90deg,#0B5FFF 0%,#0B5FFF 35%,#5FA2FF 50%,#0B5FF
 </nav>
 <nav id="mbar" aria-label="Quick links">
   <a href="#products"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7v7H4zM13 5h7v7h-7zM4 14h7v5H4zM13 14h7v5h-7z"/></svg><span>Products</span></a>
+  <a href="https://anyashield-stock-news.onrender.com/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V11M10 20V4M16 20v-7M21 20H3"/></svg><span>News</span></a>
   <button type="button" class="go" onclick="openDemo()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><span>Live demo</span></button>
   <a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg><span>Contact</span></a>
   <button type="button" onclick="window.open('https://calendly.com/kristalslaney/30min','_blank')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14v13H5zM5 10h14M9 4v4M15 4v4"/></svg><span>Book a call</span></button>
@@ -1556,6 +1558,7 @@ h1 em{background:linear-gradient(90deg,#0B5FFF 0%,#0B5FFF 35%,#5FA2FF 50%,#0B5FF
 <div id="mobile-menu" class="mobile-menu">
   <div class="mm-head"><span class="mm-brand"><div class="logo-icon"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 1.5L18 5.5V10C18 14.5 14.5 18.5 10 20C5.5 18.5 2 14.5 2 10V5.5L10 1.5Z" fill="white" fill-opacity="0.16" stroke="white" stroke-width="1.2"/><path d="M7 10l2.5 2.5 4-5" stroke="white" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span class="mm-name">Anya<span style="color:#00A99D">Shield</span></span></span><button type="button" class="mm-close" onclick="closeMobileMenu()" aria-label="Close menu">&#215;</button></div>
   <div class="mm-links">
+  <a href="https://anyashield-stock-news.onrender.com/">Company News</a>
   <a href="#products" onclick="closeMobileMenu()">Products</a>
   <a href="#anya" onclick="closeMobileMenu()">Anya AI</a>
   <a href="#technical" onclick="closeMobileMenu()">Technical</a>
@@ -1600,6 +1603,31 @@ h1 em{background:linear-gradient(90deg,#0B5FFF 0%,#0B5FFF 35%,#5FA2FF 50%,#0B5FF
     <div class="reveal"><div class="stat-val"><span>3</span></div><div class="stat-lbl">Patents pending — one for each gap we close</div></div>
   </div>
 </div>
+
+<!-- COMPANY NEWS -->
+<style>
+#cnews{background:#000;color:#fff;overflow:hidden;padding:0 3rem!important;}
+#cnews .cn{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;align-items:center;padding:56px 0;}
+#cnews h2{color:#fff;font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.08;margin:0 0 14px;}
+#cnews p{color:#b8b8b8;font-size:1.08rem;line-height:1.6;max-width:34em;margin:0;}
+#cnews .cn-key{display:flex;flex-wrap:wrap;gap:8px 22px;margin:20px 0 26px;font-weight:600;}
+#cnews .cn-key span{display:flex;align-items:center;gap:9px;}#cnews .cn-key i{width:11px;height:11px;border-radius:50%;background:var(--d);}
+#cnews .cn-go{display:inline-block;background:#00e58f;color:#000;font-weight:700;font-size:1.08rem;text-decoration:none;padding:15px 28px;border-radius:8px;}#cnews .cn-go:hover{background:#4cf0b3;}
+#cnews .cn-radar{position:relative;width:min(340px,100%);aspect-ratio:1;justify-self:end;}#cnews .cn-radar svg{position:absolute;inset:0;width:100%;height:100%;}
+#cnews .cn-radar b{position:absolute;inset:4.5%;border-radius:50%;background:conic-gradient(transparent 0 72%,#00e58f0a 74%,#00e58f70 100%);animation:cn-turn 6s linear infinite;}@keyframes cn-turn{to{transform:rotate(1turn);}}
+@media(max-width:768px){#cnews{padding:0 1.25rem!important;}#cnews .cn{grid-template-columns:minmax(0,1fr);gap:26px;padding:44px 0;}#cnews .cn-radar{justify-self:center;width:min(250px,80%);order:-1;}#cnews .cn-go{display:block;text-align:center;}}
+</style>
+<section id="cnews">
+  <div class="cn">
+    <div>
+      <h2>Is the news good or bad?</h2>
+      <p>AI reads the official reports that thousands of companies file with the US government. See at a glance who had good news, who had bad news, and who reported a hack.</p>
+      <div class="cn-key"><span><i style="--d:#00e58f"></i>Good</span><span><i style="--d:#ffc72e"></i>Mixed</span><span><i style="--d:#ff4d5e"></i>Bad</span></div>
+      <a class="cn-go" href="https://anyashield-stock-news.onrender.com/">See the company news</a>
+    </div>
+    <div class="cn-radar" aria-hidden="true"><svg viewBox="-110 -110 220 220" fill="none" stroke="#00e58f" stroke-opacity=".32" stroke-width=".7"><circle r="25"/><circle r="50"/><circle r="75"/><circle r="100"/><path d="M-100 0H100M0-100V100M-70.7-70.7 70.7 70.7M70.7-70.7-70.7 70.7" stroke-opacity=".15"/></svg><b></b><svg viewBox="-110 -110 220 220"><circle cx="17.8" cy="-33.6" r="3" fill="#00e58f"/><circle cx="66.6" cy="21.6" r="3" fill="#00e58f"/><circle cx="-19.5" cy="48.2" r="3" fill="#ffc72e"/><circle cx="-39.4" cy="-74.2" r="3" fill="#ffc72e"/><circle cx="58.3" cy="-31.0" r="3" fill="#00e58f"/><circle cx="38.6" cy="79.1" r="3" fill="#ffc72e"/><circle cx="-86.9" cy="-23.3" r="3" fill="#00e58f"/><circle cx="-8.4" cy="-59.4" r="3" fill="#00e58f"/><circle cx="-67.8" cy="52.9" r="3" fill="#ff4d5e"/></svg></div>
+  </div>
+</section>
 
 <!-- TRUST BAR -->
 <div class="trust-bar" style="background:rgba(11,95,255,0.06);border-top:1px solid rgba(11,95,255,0.15);border-bottom:1px solid rgba(11,95,255,0.15);padding:22px 24px;">
@@ -2072,6 +2100,7 @@ h1 em{background:linear-gradient(90deg,#0B5FFF 0%,#0B5FFF 35%,#5FA2FF 50%,#0B5FF
       <p class="footer-copy">&#169; 2026 AnyaShield. Austin, Texas. All concepts are original IP protected by provisional patents.</p>
     </div>
     <div class="footer-links">
+      <a href="https://anyashield-stock-news.onrender.com/">Company News</a>
       <a href="https://www.linkedin.com/company/113864226/" target="_blank">LinkedIn</a>
       <a href="https://x.com/Anyashieldx" target="_blank">X / Twitter</a>
       <a href="https://www.instagram.com/anyashield" target="_blank">Instagram</a>
